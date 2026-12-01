@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+
+    <!-- Mobile Top Header (Visible only on screens <= 767px) -->
+    <header class="mobile-header">
+        <img class="mobile-logo" src="Images/logo/Instagram-name-logo.png" alt="Instagram">
+        <div class="mobile-header-icons">
+            <img src="Images/icons/notifications.svg" alt="Notifications">
+            <img src="Images/icons/letter-messages icon.png" alt="Messages">
+        </div>
+    </header>
+
+    <!-- Fixed Left Sidebar (Collapses to icons on Tablet, Bottom Bar on Mobile) -->
+    <nav class="sidebar">
+        <div class="sidebar-top">
+            <img class="instagram-name-logo" src="Images/logo/Instagram-name-logo.png" alt="Instagram">
+
+            <div class="sidebar-links-container">
+                <div class="sidebar-link active">
+                    <img src="Images/icons/home.svg" alt="Home">
+                    <span class="nav-text home">Home</span>
+                </div>
+                <div class="sidebar-link">
+                    <img src="Images/icons/search.svg" alt="Search">
+                    <span class="nav-text">Search</span>
+                </div>
+                <div class="sidebar-link">
+                    <img src="Images/icons/explore.svg" alt="Explore">
+                    <span class="nav-text">Explore</span>
+                </div>
+                <div class="sidebar-link">
+                    <img src="Images/icons/video-reels icon.png" alt="Reels">
+                    <span class="nav-text">Reels</span>
+                </div>
+                <div class="sidebar-link hide-on-mobile">
+                    <img src="Images/icons/letter-messages icon.png" alt="Messages">
+                    <span class="nav-text">Messages</span>
+                </div>
+                <div class="sidebar-link hide-on-mobile">
+                    <img src="Images/icons/notifications.svg" alt="Notifications">
+                    <span class="nav-text">Notifications</span>
+                </div>
+                <div class="sidebar-link">
+                    <img src="Images/icons/add-create icon.png" alt="Create">
+                    <span class="nav-text">Create</span>
+                </div>
+                <div class="sidebar-link">
+                    <img class="profile-picture" src="Images/pictures/my-profile-picture.jpg" alt="Profile">
+                    <span class="nav-text">Profile</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom hide-on-mobile">
+            <div class="sidebar-link">
+                <img src="Images/icons/hamburger-menu.svg" alt="More">
+                <span class="nav-text">More</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Feed & Right Sidebar -->
+    <section class="main">
+        <div class="left-section">
+            <!-- Stories Bar -->
+            <div class="status-box">
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-1.jpg" alt="hush">
+                    </div>
+                    <div class="status-name">hush</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-2.jpg" alt="ay">
+                    </div>
+                    <div class="status-name">ay...</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-3.jpg" alt="huthang">
+                    </div>
+                    <div class="status-name">huthang</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-4.jpg" alt="ty">
+                    </div>
+                    <div class="status-name">ty...</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-5.jpg" alt="prince">
+                    </div>
+                    <div class="status-name">prince</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-6.jpg" alt="law">
+                    </div>
+                    <div class="status-name">law..</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-7.jpg" alt="kay">
+                    </div>
+                    <div class="status-name">kay..</div>
+                </div>
+                <div class="status-link-box">
+                    <div class="status-link">
+                        <img src="Images/status/status-8.jpg" alt="zusk">
+                    </div>
+                    <div class="status-name">zusk</div>
+                </div>
+            </div>
+
+            <!-- Feed Posts -->
+            <div class="feed-wrapper">
+                <!-- Post 1 -->
+                <article class="content-container">
+                    <div class="content-box">
+                        <div class="content-title">
+                            <div class="content-instablog-logo">
+                                <img src="Images/logo/istablog logo.jpg" alt="instablog9ja">
+                            </div>
+                            <div class="post-author-info">
+                                <span class="instablognaija-name">instablog9ja</span>
+                                <span class="and-name">and</span>
+                                <span class="instablog9jamedia-name">instablog9jamedia</span>
+                                <span class="content-time">&middot; 51m</span>
+                            </div>
+                        </div>
+                        <button class="more-options-btn" aria-label="More options">
+                            <img class="content-upload-icon" src="Images/icons/hamburger-menu.svg" alt="Options">
+                        </button>
+                    </div>
+
+                    <div class="content-main-picture">
+                        <img src="Images/images/image-3.jpg" alt="Post content">
+                    </div>
+
+                    <div class="below-main-picture-icon">
+                        <div class="content-left-icon">
+                            <img src="Images/icons/notifications.svg" alt="Like">
+                            <img src="Images/icons/search.svg" alt="Comment">
+                            <img src="Images/icons/direction icon.png" alt="Share">
+                        </div>
+                        <div class="content-left-icon-foward">
+                            <img src="Images/icons/bookmark-collections icon.png" alt="Save">
+                        </div>
+                    </div>
+
+                    <div class="like-content">
+                        <span>Liked by</span>
+                        <span class="idealfella">idealfella</span>
+                        <span>and</span>
+                        <span class="other">others</span>
+                    </div>
+
+                    <div class="caption-block">
+                        <div class="verified-box">
+                            <span class="verified-instablog">instablog9ja</span>
+                            <span class="verifid-icon">
+                                <img src="Images/icons/verify icon.png" alt="Verified">
+                            </span>
+                            <span class="below-picture-info">
+                                KWASU deputy bursar sl¥mps and di£§ while watching Nigeria vs South Africa match ...
+                                <span>more</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="comments-block">
+                        <div class="view-all-comment">View all 989 comments</div>
+                        <input class="input-add-a-comment" type="text" placeholder="Add a comment...">
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="content-container">
+                    <div class="content-box">
+                        <div class="content-title">
+                            <div class="content-instablog-logo">
+                                <img src="Images/logo/istablog logo.jpg" alt="instablog9ja">
+                            </div>
+                            <div class="post-author-info">
+                                <span class="instablognaija-name">instablog9ja</span>
+                                <span class="and-name">and</span>
+                                <span class="instablog9jamedia-name">instablog9jamedia</span>
+                                <span class="content-time">&middot; 51m</span>
+                            </div>
+                        </div>
+                        <button class="more-options-btn" aria-label="More options">
+                            <img class="content-upload-icon" src="Images/icons/hamburger-menu.svg" alt="Options">
+                        </button>
+                    </div>
+
+                    <div class="content-main-picture">
+                        <img src="Images/images/image-4.jpg" alt="Post content">
+                    </div>
+
+                    <div class="below-main-picture-icon">
+                        <div class="content-left-icon">
+                            <img src="Images/icons/notifications.svg" alt="Like">
+                            <img src="Images/icons/search.svg" alt="Comment">
+                            <img src="Images/icons/direction icon.png" alt="Share">
+                        </div>
+                        <div class="content-left-icon-foward">
+                            <img src="Images/icons/bookmark-collections icon.png" alt="Save">
+                        </div>
+                    </div>
+
+                    <div class="like-content">
+                        <span>Liked by</span>
+                        <span class="idealfella">idealfella</span>
+                        <span>and</span>
+                        <span class="other">others</span>
+                    </div>
+
+                    <div class="caption-block">
+                        <div class="verified-box">
+                            <span class="verified-instablog">instablog9ja</span>
+                            <span class="verifid-icon">
+                                <img src="Images/icons/verify icon.png" alt="Verified">
+                            </span>
+                            <span class="below-picture-info">
+                                KWASU deputy bursar sl¥mps and di£§ while watching Nigeria vs South Africa match ...
+                                <span>more</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="comments-block">
+                        <div class="view-all-comment">View all 989 comments</div>
+                        <input class="input-add-a-comment" type="text" placeholder="Add a comment...">
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="content-container">
+                    <div class="content-box">
+                        <div class="content-title">
+                            <div class="content-instablog-logo">
+                                <img src="Images/logo/istablog logo.jpg" alt="instablog9ja">
+                            </div>
+                            <div class="post-author-info">
+                                <span class="instablognaija-name">instablog9ja</span>
+                                <span class="and-name">and</span>
+                                <span class="instablog9jamedia-name">instablog9jamedia</span>
+                                <span class="content-time">&middot; 51m</span>
+                            </div>
+                        </div>
+                        <button class="more-options-btn" aria-label="More options">
+                            <img class="content-upload-icon" src="Images/icons/hamburger-menu.svg" alt="Options">
+                        </button>
+                    </div>
+
+                    <div class="content-main-picture">
+                        <img src="Images/images/image-3.jpg" alt="Post content">
+                    </div>
+
+                    <div class="below-main-picture-icon">
+                        <div class="content-left-icon">
+                            <img src="Images/icons/notifications.svg" alt="Like">
+                            <img src="Images/icons/search.svg" alt="Comment">
+                            <img src="Images/icons/direction icon.png" alt="Share">
+                        </div>
+                        <div class="content-left-icon-foward">
+                            <img src="Images/icons/bookmark-collections icon.png" alt="Save">
+                        </div>
+                    </div>
+
+                    <div class="like-content">
+                        <span>Liked by</span>
+                        <span class="idealfella">idealfella</span>
+                        <span>and</span>
+                        <span class="other">others</span>
+                    </div>
+
+                    <div class="caption-block">
+                        <div class="verified-box">
+                            <span class="verified-instablog">instablog9ja</span>
+                            <span class="verifid-icon">
+                                <img src="Images/icons/verify icon.png" alt="Verified">
+                            </span>
+                            <span class="below-picture-info">
+                                KWASU deputy bursar sl¥mps and di£§ while watching Nigeria vs South Africa match ...
+                                <span>more</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="comments-block">
+                        <div class="view-all-comment">View all 989 comments</div>
+                        <input class="input-add-a-comment" type="text" placeholder="Add a comment...">
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="content-container">
+                    <div class="content-box">
+                        <div class="content-title">
+                            <div class="content-instablog-logo">
+                                <img src="Images/logo/istablog logo.jpg" alt="instablog9ja">
+                            </div>
+                            <div class="post-author-info">
+                                <span class="instablognaija-name">instablog9ja</span>
+                                <span class="and-name">and</span>
+                                <span class="instablog9jamedia-name">instablog9jamedia</span>
+                                <span class="content-time">&middot; 51m</span>
+                            </div>
+                        </div>
+                        <button class="more-options-btn" aria-label="More options">
+                            <img class="content-upload-icon" src="Images/icons/hamburger-menu.svg" alt="Options">
+                        </button>
+                    </div>
+
+                    <div class="content-main-picture">
+                        <img src="Images/images/image-4.jpg" alt="Post content">
+                    </div>
+
+                    <div class="below-main-picture-icon">
+                        <div class="content-left-icon">
+                            <img src="Images/icons/notifications.svg" alt="Like">
+                            <img src="Images/icons/search.svg" alt="Comment">
+                            <img src="Images/icons/direction icon.png" alt="Share">
+                        </div>
+                        <div class="content-left-icon-foward">
+                            <img src="Images/icons/bookmark-collections icon.png" alt="Save">
+                        </div>
+                    </div>
+
+                    <div class="like-content">
+                        <span>Liked by</span>
+                        <span class="idealfella">idealfella</span>
+                        <span>and</span>
+                        <span class="other">others</span>
+                    </div>
+
+                    <div class="caption-block">
+                        <div class="verified-box">
+                            <span class="verified-instablog">instablog9ja</span>
+                            <span class="verifid-icon">
+                                <img src="Images/icons/verify icon.png" alt="Verified">
+                            </span>
+                            <span class="below-picture-info">
+                                KWASU deputy bursar sl¥mps and di£§ while watching Nigeria vs South Africa match ...
+                                <span>more</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="comments-block">
+                        <div class="view-all-comment">View all 989 comments</div>
+                        <input class="input-add-a-comment" type="text" placeholder="Add a comment...">
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Sticky Right Section -->
+        <aside class="right-section">
+            <div class="right-section-sticky">
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/pictures/my-profile-picture.jpg" alt="tso_creativedev">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">tso_creativedev</div>
+                            <div class="tso-display-name">TSO Creative Dev</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Switch</div>
+                </div>
+
+                <div class="suggested-for-you-box">
+                    <div class="suggested-for-you">Suggested for you</div>
+                    <div class="see-all">See All</div>
+                </div>
+
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/status/status-7.jpg" alt="ajmorisss">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">ajmorisss</div>
+                            <div class="suggested-for-you-second">Suggested for you</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Follow</div>
+                </div>
+
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/status/status-9.jpg" alt="deboooo">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">deboooo</div>
+                            <div class="suggested-for-you-second">Suggested for you</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Follow</div>
+                </div>
+
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/status/status-10.jpg" alt="mooree">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">mooree</div>
+                            <div class="suggested-for-you-second">Suggested for you</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Follow</div>
+                </div>
+
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/status/status-11.jpg" alt="rejinaaa">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">rejinaaa</div>
+                            <div class="suggested-for-you-second">Suggested for you</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Follow</div>
+                </div>
+
+                <div class="right-section-boxes">
+                    <div class="right-section-details-box">
+                        <div class="right-section-profile-pix">
+                            <img src="Images/status/status-1.jpg" alt="yannn">
+                        </div>
+                        <div class="right-section-details">
+                            <div class="tso-user-name">yannn</div>
+                            <div class="suggested-for-you-second">Suggested for you</div>
+                        </div>
+                    </div>
+                    <div class="switch-follow">Follow</div>
+                </div>
+
+                <footer class="right-footer">
+                    <div class="footer-links">
+                        <span>About</span> &middot; <span>Help</span> &middot; <span>Press</span> &middot;
+                        <span>API</span> &middot; <span>Jobs</span> &middot; <span>Privacy</span> &middot;
+                        <span>Terms</span> &middot; <span>Locations</span> &middot; <span>Language</span> &middot;
+                        <span>TSO Verified</span>
+                    </div>
+                    <div class="instagram-from-meta">&copy; 2024 INSTAGRAM FROM TSOCREATIVEDEV</div>
+                </footer>
+            </div>
+        </aside>
+    </section>
+
+</body>
+
+</html>

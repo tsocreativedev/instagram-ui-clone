@@ -1,0 +1,446 @@
+.main {
+    display: flex;
+    justify-content: center;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 24px 20px 60px 20px;
+    gap: 64px;
+}
+
+/* ---------------- Left / Center Feed Section ---------------- */
+.left-section {
+    width: 100%;
+    max-width: 630px;
+    min-width: 0;
+}
+
+/* Stories Bar */
+.status-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 8px 4px 24px 4px;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+}
+
+.status-box::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+.status-link-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: 66px;
+}
+
+.status-link {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    padding: 2.5px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    margin-bottom: 6px;
+    transition: transform 0.2s ease;
+}
+
+.status-link-box:hover .status-link {
+    transform: scale(1.04);
+}
+
+.status-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2.5px solid #ffffff;
+}
+
+.status-name {
+    font-size: 12px;
+    color: #262626;
+    max-width: 66px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Feed Posts Container */
+.feed-wrapper {
+    max-width: 470px;
+    margin: 0 auto;
+}
+
+.content-container {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #efefef;
+}
+
+.content-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 2px;
+}
+
+.content-title {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.content-instablog-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    padding: 1.5px;
+    background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+    margin-right: 10px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.content-instablog-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1.5px solid #ffffff;
+}
+
+.post-author-info {
+    font-size: 13.5px;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.instablognaija-name,
+.instablog9jamedia-name {
+    font-weight: 600;
+    color: #0f0f0f;
+    cursor: pointer;
+}
+
+.instablognaija-name:hover,
+.instablog9jamedia-name:hover {
+    opacity: 0.7;
+}
+
+.and-name {
+    color: #737373;
+    margin: 0 3px;
+}
+
+.content-time {
+    color: #737373;
+    font-weight: 400;
+    margin-left: 2px;
+}
+
+.more-options-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.more-options-btn:hover {
+    background-color: #f2f2f2;
+}
+
+.content-upload-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Main Post Image */
+.content-main-picture {
+    width: 100%;
+    aspect-ratio: 4 / 4.2;
+    background-color: #f5f5f5;
+    border: 1px solid #efefef;
+    border-radius: 4px;
+    margin: 4px 0 10px 0;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.content-main-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Action Icons Row */
+.below-main-picture-icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.content-left-icon {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.content-left-icon img,
+.content-left-icon-foward img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.content-left-icon img:hover,
+.content-left-icon-foward img:hover {
+    opacity: 0.6;
+    transform: scale(1.08);
+}
+
+/* Likes & Caption */
+.like-content {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13.5px;
+    margin-bottom: 6px;
+    color: #0f0f0f;
+}
+
+.idealfella,
+.other {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.caption-block {
+    margin-bottom: 6px;
+    line-height: 1.45;
+    font-size: 13.5px;
+}
+
+.verified-instablog {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.verifid-icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 3px 2px 2px;
+}
+
+.verifid-icon img {
+    width: 14px;
+    height: 14px;
+}
+
+.below-picture-info {
+    color: #0f0f0f;
+}
+
+.below-picture-info span {
+    color: #737373;
+    cursor: pointer;
+}
+
+/* Comments */
+.view-all-comment {
+    font-size: 13.5px;
+    color: #737373;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.input-add-a-comment {
+    width: 100%;
+    height: 32px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: #0f0f0f;
+    background: transparent;
+}
+
+.input-add-a-comment::placeholder {
+    color: #737373;
+}
+
+/* ---------------- Sticky Right Suggestions Section ---------------- */
+.right-section {
+    width: 310px;
+    flex-shrink: 0;
+    padding-top: 12px;
+}
+
+.right-section-sticky {
+    position: sticky;
+    top: 32px;
+}
+
+.right-section-boxes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.right-section-details-box {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.right-section-profile-pix {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid #efefef;
+}
+
+.right-section-profile-pix img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.right-section-details {
+    padding-left: 12px;
+    min-width: 0;
+}
+
+.tso-user-name {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: #0f0f0f;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tso-display-name,
+.suggested-for-you-second {
+    color: #737373;
+    font-size: 12.5px;
+    margin-top: 2px;
+}
+
+.switch-follow {
+    color: #0095f6;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color 0.15s ease;
+}
+
+.switch-follow:hover {
+    color: #00376b;
+}
+
+.suggested-for-you-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 22px 0 14px 0;
+}
+
+.suggested-for-you {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: #737373;
+}
+
+.see-all {
+    font-weight: 600;
+    font-size: 12px;
+    color: #0f0f0f;
+    cursor: pointer;
+}
+
+.see-all:hover {
+    opacity: 0.6;
+}
+
+/* Footer Links */
+.right-footer {
+    margin-top: 28px;
+    color: #c7c7c7;
+    font-size: 11.5px;
+    line-height: 1.6;
+}
+
+.footer-links span {
+    cursor: pointer;
+}
+
+.footer-links span:hover {
+    text-decoration: underline;
+}
+
+.instagram-from-meta {
+    margin-top: 16px;
+    font-size: 11.5px;
+    letter-spacing: 0.2px;
+}
+
+/* ---------------- Responsive Breakpoints ---------------- */
+
+/* Hide Right Suggestions on Tablet & Small Laptops */
+@media (max-width: 1160px) {
+    .right-section {
+        display: none;
+    }
+
+    .main {
+        padding: 20px 16px 60px 16px;
+    }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+    .main {
+        padding: 12px 0 24px 0;
+    }
+
+    .status-box {
+        padding: 4px 12px 14px 12px;
+        border-bottom: 1px solid #efefef;
+        margin-bottom: 8px;
+    }
+
+    .feed-wrapper {
+        max-width: 100%;
+    }
+
+    .content-box,
+    .below-main-picture-icon,
+    .like-content,
+    .caption-block,
+    .comments-block {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .content-main-picture {
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+}

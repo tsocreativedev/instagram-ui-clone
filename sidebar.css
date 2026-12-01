@@ -1,0 +1,180 @@
+/* Desktop Fixed Sidebar */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 245px;
+    background-color: #ffffff;
+    border-right: 1px solid #dbdbdb;
+    padding: 8px 12px 20px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 100;
+    transition: width 0.2s ease;
+}
+
+.instagram-name-logo {
+    width: 115px;
+    height: auto;
+    margin: 24px 12px 26px 12px;
+    cursor: pointer;
+}
+
+.sidebar-links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sidebar-link {
+    height: 48px;
+    padding: 0 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    font-size: 15px;
+    color: #0f0f0f;
+}
+
+.sidebar-link:hover {
+    background-color: #f2f2f2;
+}
+
+.sidebar-link:hover img {
+    transform: scale(1.06);
+}
+
+.sidebar-link img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: 16px;
+    transition: transform 0.15s ease;
+}
+
+.sidebar-link .home {
+    font-weight: 700;
+}
+
+.sidebar-link .profile-picture {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid #0f0f0f;
+}
+
+/* Mobile Header (Hidden on Desktop/Tablet) */
+.mobile-header {
+    display: none;
+}
+
+/* Tablet Breakpoint: Collapse sidebar to icons only */
+@media (max-width: 1160px) {
+    .sidebar {
+        width: 72px;
+        align-items: center;
+        padding: 12px 8px 20px 8px;
+    }
+
+    .instagram-name-logo {
+        width: 48px;
+        margin: 20px auto 28px auto;
+    }
+
+    .sidebar-link {
+        justify-content: center;
+        padding: 0;
+        width: 48px;
+    }
+
+    .sidebar-link img {
+        margin-right: 0;
+    }
+
+    .nav-text {
+        display: none;
+    }
+}
+
+/* Mobile Breakpoint: Fixed Top Header & Fixed Bottom Nav */
+@media (max-width: 767px) {
+    .mobile-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 56px;
+        background-color: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid #dbdbdb;
+        padding: 0 16px;
+        z-index: 200;
+    }
+
+    .mobile-logo {
+        height: 32px;
+        width: auto;
+    }
+
+    .mobile-header-icons {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .mobile-header-icons img {
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+    }
+
+    .sidebar {
+        top: auto;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 52px;
+        flex-direction: row;
+        border-right: none;
+        border-top: 1px solid #dbdbdb;
+        padding: 0;
+        background-color: #ffffff;
+    }
+
+    .sidebar-top {
+        width: 100%;
+    }
+
+    .instagram-name-logo,
+    .sidebar-bottom,
+    .hide-on-mobile {
+        display: none;
+    }
+
+    .sidebar-links-container {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        height: 52px;
+        gap: 0;
+    }
+
+    .sidebar-link {
+        height: 100%;
+        width: auto;
+        flex: 1;
+        border-radius: 0;
+    }
+
+    .sidebar-link:hover {
+        background-color: transparent;
+    }
+}
